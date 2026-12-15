@@ -1,5 +1,5 @@
 # Base image: Microsoft Playwright (includes Node.js, npm, Playwright, and browsers)
-FROM mcr.microsoft.com/playwright:v1.64.1-jammy
+FROM mcr.microsoft.com/playwright:v1.65.2-jammy
 
 # Install AWS CLI v2
 RUN apt-get update \
